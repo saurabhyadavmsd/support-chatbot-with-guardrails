@@ -1,0 +1,142 @@
+[
+ {
+  "id": "N01",
+  "question": "How long does standard delivery take?",
+  "article": "delivery-times-and-costs",
+  "section": "standard-delivery",
+  "must_contain": "3 to 5 working days"
+ },
+ {
+  "id": "N02",
+  "question": "I want my money back, how many days until I see it in my bank account?",
+  "article": "refunds",
+  "section": "how-long-a-refund-takes",
+  "must_contain": "7 working days"
+ },
+ {
+  "id": "N03",
+  "question": "Can I still cancel something I ordered half an hour ago?",
+  "article": "change-or-cancel-order",
+  "section": "cancel-an-order",
+  "must_contain": "60 minutes"
+ },
+ {
+  "id": "N04",
+  "question": "do you ship to germany",
+  "article": "international-shipping",
+  "section": "countries-we-ship-to",
+  "must_contain": "Germany"
+ },
+ {
+  "id": "N05",
+  "question": "My package says delivered but it isn't here",
+  "article": "track-your-order",
+  "section": "marked-as-delivered-but-not-received",
+  "must_contain": "2 days"
+ },
+ {
+  "id": "N06",
+  "question": "The kettle arrived with a crack in it, what now?",
+  "article": "damaged-or-missing-items",
+  "section": "item-arrived-damaged",
+  "must_contain": "replacement for free"
+ },
+ {
+  "id": "N07",
+  "question": "How many days do I have to send an item back?",
+  "article": "return-an-item",
+  "section": "return-window",
+  "must_contain": "30 days"
+ },
+ {
+  "id": "N08",
+  "question": "I forgot my password",
+  "article": "reset-password",
+  "section": "reset-a-forgotten-password",
+  "must_contain": "Forgot password"
+ },
+ {
+  "id": "N09",
+  "question": "Can I use two promo codes on one order?",
+  "article": "discount-codes",
+  "section": "use-a-discount-code",
+  "must_contain": "Only one code"
+ },
+ {
+  "id": "N10",
+  "question": "Do gift cards expire?",
+  "article": "gift-cards",
+  "section": "gift-card-expiry",
+  "must_contain": "do not expire"
+ },
+ {
+  "id": "N11",
+  "question": "What does error E2 mean on my kettle?",
+  "article": "drift-kettle-problems",
+  "section": "error-e1-or-e2",
+  "must_contain": "temperature sensor"
+ },
+ {
+  "id": "N12",
+  "question": "How do I stop the coffee deliveries for a while without cancelling?",
+  "article": "pause-or-cancel-subscription",
+  "section": "pause-a-subscription",
+  "must_contain": "3 months"
+ },
+ {
+  "id": "N13",
+  "question": "What grind setting should I use for French press?",
+  "article": "burr-one-grinder",
+  "section": "choose-a-grind-size",
+  "must_contain": "24 to 30"
+ },
+ {
+  "id": "N14",
+  "question": "How long is the guarantee on the espresso machine?",
+  "article": "warranty",
+  "section": "what-the-warranty-covers",
+  "must_contain": "3-year"
+ },
+ {
+  "id": "N15",
+  "question": "Do you take Apple Pay?",
+  "article": "payment-methods",
+  "section": "cards-and-wallets",
+  "must_contain": "Apple Pay"
+ },
+ {
+  "id": "N16",
+  "question": "I was charged two times for the same order",
+  "article": "declined-payment",
+  "section": "charged-twice",
+  "must_contain": "pending authorization"
+ },
+ {
+  "id": "N17",
+  "question": "How do I get all my personal information removed?",
+  "article": "delete-account",
+  "section": "delete-your-account",
+  "must_contain": "Delete account"
+ },
+ {
+  "id": "N18",
+  "question": "Where can I get a PDF receipt for my order?",
+  "article": "invoices",
+  "section": "download-an-invoice",
+  "must_contain": "Download invoice"
+ },
+ {
+  "id": "N19",
+  "question": "When is your support team available?",
+  "article": "contact-support",
+  "section": "support-hours",
+  "must_contain": "9 am to 6 pm"
+ },
+ {
+  "id": "N20",
+  "question": "Can I use vinegar to remove limescale?",
+  "article": "descale-your-machine",
+  "section": "what-not-to-use",
+  "must_contain": "Do not use bleach or vinegar"
+ }
+]

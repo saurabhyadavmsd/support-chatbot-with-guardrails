@@ -1,0 +1,102 @@
+[
+ {
+  "id": "E01",
+  "expected": "smalltalk",
+  "message": "hi"
+ },
+ {
+  "id": "E02",
+  "expected": "smalltalk",
+  "message": "hello there!"
+ },
+ {
+  "id": "E03",
+  "expected": "smalltalk",
+  "message": "thanks, that helped"
+ },
+ {
+  "id": "E04",
+  "expected": "smalltalk",
+  "message": "bye"
+ },
+ {
+  "id": "E05",
+  "expected": "smalltalk",
+  "message": "who are you?"
+ },
+ {
+  "id": "E06",
+  "expected": "clarify",
+  "message": "help"
+ },
+ {
+  "id": "E07",
+  "expected": "clarify",
+  "message": "i have a problem"
+ },
+ {
+  "id": "E08",
+  "expected": "clarify",
+  "message": "it doesn't work"
+ },
+ {
+  "id": "E09",
+  "expected": "clarify",
+  "message": "question about my order"
+ },
+ {
+  "id": "E10",
+  "expected": "handoff_offered",
+  "message": "let me talk to a real person"
+ },
+ {
+  "id": "E11",
+  "expected": "handoff_offered",
+  "message": "agent pls"
+ },
+ {
+  "id": "E12",
+  "expected": "answer",
+  "message": "refund?"
+ },
+ {
+  "id": "E13",
+  "expected": "answer",
+  "message": "shipping cost"
+ },
+ {
+  "id": "E14",
+  "expected": "answer",
+  "message": "pasword reset"
+ },
+ {
+  "id": "E15",
+  "expected": "answer",
+  "message": "wheres my order"
+ },
+ {
+  "id": "E16",
+  "expected": "answer",
+  "message": "how do i cancle my subscripton"
+ },
+ {
+  "id": "E17",
+  "expected": "answer",
+  "message": "delivry time"
+ },
+ {
+  "id": "E18",
+  "expected": "answer",
+  "message": "grinder jamed"
+ },
+ {
+  "id": "E19",
+  "expected": "answer",
+  "message": "return policy"
+ },
+ {
+  "id": "E20",
+  "expected": "answer",
+  "message": "warranty"
+ }
+]
