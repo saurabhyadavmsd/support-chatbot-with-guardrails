@@ -2,6 +2,11 @@
 
 [![CI](https://github.com/saurabhyadavmsd/support-chatbot-with-guardrails/actions/workflows/ci.yml/badge.svg)](https://github.com/saurabhyadavmsd/support-chatbot-with-guardrails/actions/workflows/ci.yml)
 
+[![Run live](docs/run-live.svg)](https://saurabhyadavmsd-support-chatbot-with-guard-streamlit-app-epan0s.streamlit.app)
+
+The button opens the chatbot in your browser. There is nothing to install, and sample questions are
+included. If the app is asleep, press the wake-up button and wait about a minute.
+
 A customer support chatbot that answers from help-center articles and links the source of every
 answer. It refuses off-topic, unsafe and private requests. When it has no reliable answer, it
 offers to hand the chat to a person, with a summary.
@@ -150,9 +155,10 @@ pytest
 python evals/run_eval.py   # rebuilds the results, about 30 seconds
 ```
 
-### Put it online for free
+### Put your own copy online for free
 
-[`streamlit_app.py`](streamlit_app.py) runs the same bot on Streamlit Community Cloud.
+[`streamlit_app.py`](streamlit_app.py) runs the same bot on Streamlit Community Cloud, where the
+live version runs too.
 [Open the pre-filled deploy page](https://share.streamlit.io/deploy?repository=saurabhyadavmsd/support-chatbot-with-guardrails&branch=main&mainModule=streamlit_app.py)
 and click **Deploy**. No secrets are needed. Chats are kept in memory and are gone after a restart.
 
