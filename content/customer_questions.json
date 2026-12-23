@@ -1,0 +1,542 @@
+{
+ "track-your-order#find-your-tracking-link": [
+  "where is my order",
+  "how can I track my parcel",
+  "I need the tracking number",
+  "when will my package arrive"
+ ],
+ "track-your-order#tracking-has-not-updated": [
+  "the tracking is stuck",
+  "tracking shows no movement for days",
+  "my parcel seems lost"
+ ],
+ "track-your-order#marked-as-delivered-but-not-received": [
+  "it says delivered but I have nothing",
+  "someone stole my package",
+  "parcel never arrived"
+ ],
+ "change-or-cancel-order#cancel-an-order": [
+  "I ordered by mistake",
+  "stop my order",
+  "I don't want it anymore, can I cancel"
+ ],
+ "change-or-cancel-order#change-the-delivery-address": [
+  "I entered the wrong address",
+  "send it to a different address",
+  "I am moving house"
+ ],
+ "change-or-cancel-order#add-or-remove-items": [
+  "add another item to my order",
+  "change the quantity",
+  "edit my order"
+ ],
+ "order-confirmation#when-the-email-arrives": [
+  "no confirmation email",
+  "did my order go through",
+  "how do I know that you got my order"
+ ],
+ "order-confirmation#no-email-and-no-order-in-your-account": [
+  "my order is not in my account",
+  "money taken but there is no order"
+ ],
+ "order-confirmation#mistyped-email-address": [
+  "I made a typo in my email address",
+  "wrong email at checkout"
+ ],
+ "preorders-and-backorders#how-preorders-work": [
+  "when am I charged for a preorder",
+  "can I reserve something that is not released yet"
+ ],
+ "preorders-and-backorders#get-a-back-in-stock-alert": [
+  "it is sold out, when will it be back",
+  "notify me when available",
+  "out of stock"
+ ],
+ "preorders-and-backorders#mixed-orders": [
+  "will my items be sent separately",
+  "part of my order is on preorder"
+ ],
+ "delivery-times-and-costs#standard-delivery": [
+  "how much is shipping",
+  "when is shipping free",
+  "minimum order for free delivery",
+  "how many days for delivery",
+  "is delivery free above a certain amount"
+ ],
+ "delivery-times-and-costs#express-delivery": [
+  "can I get it tomorrow",
+  "next day delivery",
+  "fastest shipping option",
+  "I need it urgently"
+ ],
+ "delivery-times-and-costs#weekends-and-holidays": [
+  "do you deliver on Saturday",
+  "delivery on a holiday",
+  "will it ship on Sunday"
+ ],
+ "international-shipping#countries-we-ship-to": [
+  "do you ship abroad",
+  "do you deliver to my country",
+  "can I order from Australia",
+  "shipping to Europe"
+ ],
+ "international-shipping#international-delivery-time-and-cost": [
+  "how much is shipping to the UK",
+  "how long does delivery to France take",
+  "cost of overseas shipping"
+ ],
+ "international-shipping#customs-and-import-tax": [
+  "do I pay customs",
+  "import fees",
+  "taxes on international orders",
+  "VAT and duty"
+ ],
+ "damaged-or-missing-items#item-arrived-damaged": [
+  "it arrived broken",
+  "the glass is cracked",
+  "the box was crushed",
+  "my item is scratched or dented",
+  "there is a crack in it",
+  "it was already broken when I opened it"
+ ],
+ "damaged-or-missing-items#wrong-item-received": [
+  "you sent me the wrong thing",
+  "I got a different product",
+  "this is not what I ordered",
+  "I ordered a red one but got a green one",
+  "the colour is wrong"
+ ],
+ "damaged-or-missing-items#item-missing-from-the-parcel": [
+  "something is missing from my box",
+  "only part of my order came",
+  "I received fewer items than I paid for",
+  "there should be more in the box",
+  "I only got one instead of two"
+ ],
+ "missed-delivery#what-the-carrier-does-next": [
+  "I was not home when the driver came",
+  "nobody was in for the delivery",
+  "will they try again"
+ ],
+ "missed-delivery#collect-from-a-pickup-point": [
+  "where do I collect my parcel",
+  "what do I need to pick up my package",
+  "can my friend collect it"
+ ],
+ "missed-delivery#parcel-sent-back-to-us": [
+  "I did not collect the parcel in time",
+  "my package went back to the sender"
+ ],
+ "return-an-item#return-window": [
+  "how long can I return something",
+  "I changed my mind",
+  "is it too late to return",
+  "can I send back something I opened and used",
+  "what is your return policy",
+  "how many days do I have to return an item",
+  "how long can I think about it"
+ ],
+ "return-an-item#start-a-return": [
+  "how do I return something",
+  "I want to send this back",
+  "where is the return label"
+ ],
+ "return-an-item#return-cost": [
+  "is returning free",
+  "who pays for return postage",
+  "return shipping fee"
+ ],
+ "return-an-item#items-that-cannot-be-returned": [
+  "can I return opened coffee",
+  "which items are final sale",
+  "return coffee that I don't like"
+ ],
+ "refunds#how-long-a-refund-takes": [
+  "where is my refund",
+  "when do I get my money back",
+  "refund has not arrived",
+  "how long until I am refunded"
+ ],
+ "refunds#where-the-money-goes": [
+  "can you refund to another card",
+  "refund to a different account",
+  "my old card is closed"
+ ],
+ "refunds#partial-refunds": [
+  "I did not get the full amount back",
+  "why is my refund less than I paid"
+ ],
+ "exchanges#exchange-for-another-color-or-size": [
+  "swap for a different colour",
+  "I want another size",
+  "change the version that I bought",
+  "I would prefer it in black",
+  "I want the white one instead"
+ ],
+ "exchanges#exchange-for-a-different-product": [
+  "swap it for something else",
+  "exchange a kettle for a grinder"
+ ],
+ "gift-returns#return-without-the-buyer-knowing": [
+  "return a present secretly",
+  "I don't like my gift",
+  "will the person who gave it find out"
+ ],
+ "gift-returns#refund-for-a-gift": [
+  "do I get cash for a returned gift",
+  "store credit for a present"
+ ],
+ "payment-methods#cards-and-wallets": [
+  "which cards do you accept",
+  "how can I pay",
+  "do you take PayPal",
+  "can I pay by bank transfer",
+  "do you accept bitcoin",
+  "do you take Visa or Mastercard"
+ ],
+ "payment-methods#pay-in-installments": [
+  "pay later",
+  "split the payment",
+  "monthly payments",
+  "buy now pay later"
+ ],
+ "payment-methods#which-currency-you-are-charged-in": [
+  "what currency are the prices in",
+  "can I pay in euros",
+  "exchange rate"
+ ],
+ "declined-payment#why-a-payment-is-declined": [
+  "my card was rejected",
+  "payment failed",
+  "checkout error with my card"
+ ],
+ "declined-payment#what-to-try": [
+  "what do I do if my payment does not go through",
+  "checkout will not accept my card"
+ ],
+ "declined-payment#charged-twice": [
+  "you charged me double",
+  "duplicate charge",
+  "two payments on my bank statement"
+ ],
+ "discount-codes#use-a-discount-code": [
+  "where do I enter a voucher",
+  "how do I use my coupon",
+  "combine codes",
+  "can I use two codes at once"
+ ],
+ "discount-codes#code-does-not-work": [
+  "my coupon is invalid",
+  "the promo code is rejected",
+  "code expired"
+ ],
+ "discount-codes#student-discount": [
+  "I am at university, is there a deal",
+  "college student offer"
+ ],
+ "invoices#download-an-invoice": [
+  "I need a receipt",
+  "proof of purchase",
+  "get a bill for my order"
+ ],
+ "invoices#add-a-company-name-or-tax-id": [
+  "business name on the invoice",
+  "VAT number on my bill",
+  "invoice for my company"
+ ],
+ "gift-cards#buy-a-gift-card": [
+  "I want to give a gift card",
+  "send a voucher as a present",
+  "what amounts do gift cards come in"
+ ],
+ "gift-cards#redeem-a-gift-card": [
+  "how do I spend my gift card",
+  "where do I type the gift card code",
+  "remaining balance"
+ ],
+ "gift-cards#gift-card-expiry": [
+  "is my old gift card still valid",
+  "swap a gift card for cash"
+ ],
+ "gift-cards#lost-gift-card": [
+  "I can't find my gift card",
+  "I lost the gift card email",
+  "send the gift card again"
+ ],
+ "price-changes#price-dropped-after-you-ordered": [
+  "it is cheaper now than when I paid",
+  "the item went on sale after I bought it",
+  "refund the price difference",
+  "I paid more last week than it costs today"
+ ],
+ "price-changes#price-matching": [
+  "another shop sells it for less",
+  "will you match a competitor"
+ ],
+ "create-account#do-you-need-an-account": [
+  "checkout without registering",
+  "order as a guest"
+ ],
+ "create-account#sign-up": [
+  "how do I register",
+  "open a new account",
+  "activation link"
+ ],
+ "reset-password#reset-a-forgotten-password": [
+  "I can't remember my password",
+  "can't sign in",
+  "change my password"
+ ],
+ "reset-password#reset-email-does-not-arrive": [
+  "no reset link",
+  "the password email never came"
+ ],
+ "reset-password#account-locked": [
+  "I am locked out",
+  "too many login attempts"
+ ],
+ "two-step-verification#turn-on-two-step-verification": [
+  "set up two factor authentication",
+  "2FA",
+  "make my account more secure",
+  "authenticator app"
+ ],
+ "two-step-verification#lost-your-phone": [
+  "I have a new phone and can't get the code",
+  "lost my authenticator",
+  "recovery code",
+  "my phone is gone and I cannot log in"
+ ],
+ "update-account-details#change-your-email-address": [
+  "use another email for my account",
+  "update my email"
+ ],
+ "update-account-details#change-your-phone-number-or-address": [
+  "my phone number changed",
+  "update my home address in my profile"
+ ],
+ "delete-account#delete-your-account": [
+  "close my account",
+  "erase my data",
+  "right to be forgotten"
+ ],
+ "delete-account#data-we-must-keep": [
+  "what do you keep after I delete my account",
+  "how long do you store invoices"
+ ],
+ "privacy-and-data#data-we-collect": [
+  "what information do you have about me",
+  "do you save my card details",
+  "is my payment information safe"
+ ],
+ "privacy-and-data#download-your-data": [
+  "get a copy of my data",
+  "export my personal information",
+  "GDPR request"
+ ],
+ "privacy-and-data#sharing-your-data": [
+  "who sees my data",
+  "do you give my information to other companies"
+ ],
+ "marketing-emails#unsubscribe": [
+  "stop sending me emails",
+  "too much spam from you",
+  "opt out of the newsletter"
+ ],
+ "marketing-emails#emails-you-still-receive": [
+  "why do I still get emails after unsubscribing"
+ ],
+ "spot-fake-messages#what-we-never-ask-for": [
+  "is this email really from you",
+  "someone asked for my password",
+  "I got a weird text message about my order",
+  "I received a suspicious email"
+ ],
+ "spot-fake-messages#report-a-suspicious-message": [
+  "report phishing",
+  "I clicked on a scam link",
+  "fake email in your name"
+ ],
+ "coffee-subscription#how-the-subscription-works": [
+  "how does the coffee plan work",
+  "how much is the subscription",
+  "is there a minimum contract",
+  "get coffee regularly"
+ ],
+ "coffee-subscription#choose-or-change-your-coffee": [
+  "change how often I get coffee",
+  "get deliveries less often",
+  "switch to a dark roast",
+  "whole beans or ground",
+  "can I get coffee once a month",
+  "more time between deliveries"
+ ],
+ "pause-or-cancel-subscription#skip-a-delivery": [
+  "I don't need coffee this time",
+  "skip next month"
+ ],
+ "pause-or-cancel-subscription#pause-a-subscription": [
+  "I'm going on holiday, stop my coffee",
+  "put my subscription on hold",
+  "take a break",
+  "I am away for a month, hold my deliveries",
+  "no coffee while I travel"
+ ],
+ "pause-or-cancel-subscription#cancel-a-subscription": [
+  "end my subscription",
+  "I don't want coffee anymore",
+  "cancellation fee"
+ ],
+ "warranty#what-the-warranty-covers": [
+  "how long is the warranty",
+  "is my grinder still under guarantee",
+  "it stopped working after a year",
+  "my machine broke after a few months, is it covered",
+  "it died, do I get a new one"
+ ],
+ "warranty#what-the-warranty-does-not-cover": [
+  "I dropped it, is that covered",
+  "is limescale damage covered"
+ ],
+ "warranty#make-a-warranty-claim": [
+  "how do I claim on the warranty",
+  "get my broken machine repaired",
+  "send it in for repair"
+ ],
+ "drift-kettle-setup#first-use": [
+  "my new kettle smells",
+  "what do I do before I use the kettle",
+  "clean a new kettle"
+ ],
+ "drift-kettle-setup#set-the-temperature": [
+  "change the temperature on the kettle",
+  "switch degrees",
+  "water for green tea"
+ ],
+ "drift-kettle-setup#keep-warm-mode": [
+  "keep the water hot",
+  "hold the temperature"
+ ],
+ "drift-kettle-problems#kettle-does-not-turn-on": [
+  "my kettle is dead",
+  "the kettle does nothing",
+  "kettle switched itself off"
+ ],
+ "drift-kettle-problems#error-e1-or-e2": [
+  "the kettle shows an error",
+  "E1 on the display",
+  "what does the error code mean"
+ ],
+ "drift-kettle-problems#kettle-leaks": [
+  "water comes out of the bottom of the kettle",
+  "puddle under my kettle"
+ ],
+ "burr-one-grinder#choose-a-grind-size": [
+  "grind for filter coffee",
+  "how fine should I grind",
+  "coffee is too coarse"
+ ],
+ "burr-one-grinder#clean-the-grinder": [
+  "grinder cleaning",
+  "can I wash the grinder",
+  "old coffee in the burrs"
+ ],
+ "burr-one-grinder#grinder-is-jammed": [
+  "the grinder is stuck",
+  "grinder makes noise but nothing comes out",
+  "grinder stopped turning"
+ ],
+ "halo-espresso-machine#machine-does-not-build-pressure": [
+  "espresso comes out too fast",
+  "weak espresso",
+  "low pressure"
+ ],
+ "halo-espresso-machine#milk-does-not-froth": [
+  "no foam",
+  "steam wand is not working",
+  "cappuccino milk stays flat"
+ ],
+ "halo-espresso-machine#water-tank-size": [
+  "how much water does the machine hold",
+  "remove the water tank"
+ ],
+ "descale-your-machine#how-often-to-descale": [
+  "when should I descale",
+  "hard water"
+ ],
+ "descale-your-machine#descale-with-citric-acid": [
+  "how do I remove limescale",
+  "white stuff in my kettle",
+  "descaling instructions",
+  "there is a white layer inside",
+  "chalky deposits in the water"
+ ],
+ "descale-your-machine#what-not-to-use": [
+  "can I clean it with bleach",
+  "is vinegar safe for my machine",
+  "can I use vinegar",
+  "can I use a cleaning product"
+ ],
+ "recycle-old-products#send-back-an-old-appliance": [
+  "what do I do with my old machine",
+  "throw away an old kettle",
+  "get rid of old equipment",
+  "can you take my old grinder"
+ ],
+ "recycle-old-products#recycle-coffee-bags": [
+  "is the packaging recyclable",
+  "which bin do the bags go in"
+ ],
+ "replacement-parts#order-a-part": [
+  "buy a spare part",
+  "I broke the lid",
+  "new water tank",
+  "replacement filter",
+  "where can I get a new lid",
+  "I need a new part for my kettle"
+ ],
+ "replacement-parts#which-part-fits": [
+  "find my model number",
+  "is this part compatible"
+ ],
+ "product-recall#check-for-a-recall": [
+  "has my product been recalled",
+  "is my machine safe"
+ ],
+ "product-recall#report-a-safety-problem": [
+  "it gave me a shock",
+  "there is smoke",
+  "it is sparking",
+  "burning smell",
+  "the machine shocked me",
+  "is it dangerous"
+ ],
+ "contact-support#support-hours": [
+  "are you open on weekends",
+  "what time can I reach you",
+  "how fast do you reply",
+  "when is the support team there"
+ ],
+ "contact-support#ways-to-reach-us": [
+  "what is your phone number",
+  "how do I contact you",
+  "email address of support"
+ ],
+ "contact-support#make-a-complaint": [
+  "I am unhappy with the service",
+  "speak to a manager",
+  "this is unacceptable"
+ ],
+ "trade-orders#trade-account": [
+  "I run a coffee shop",
+  "buy for my office",
+  "wholesale account",
+  "I want to order for my restaurant"
+ ],
+ "trade-orders#trade-discount": [
+  "bulk discount",
+  "price for large orders",
+  "cheaper if I buy many",
+  "we are a company, do we get a better price"
+ ]
+}
