@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}} - Maplekite help</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1d2a26; --bg: #fff; --soft: #eef4f1; --accent: #14654e; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #e6ece9; --bg: #131a18; --soft: #1e2926; --accent: #7fd1b5; } }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 24px 20px 80px; }
+  nav { max-width: 680px; margin: 0 auto; padding: 16px 20px 0; font-size: 15px; }
+  a { color: var(--accent); }
+  h1 { line-height: 1.2; } h2 { margin-top: 1.8em; font-size: 1.2em; }
+  h2:target { background: var(--soft); box-shadow: 0 0 0 8px var(--soft); }
+  footer { margin-top: 48px; font-size: 14px; opacity: .75; }
+</style>
+</head>
+<body>
+<nav><a href="/">Support chat</a> / <a href="/help">Help center</a></nav>
+<main>{{body}}<footer>Maplekite is a fictional company, made up for this demo.</footer></main>
+</body>
+</html>
