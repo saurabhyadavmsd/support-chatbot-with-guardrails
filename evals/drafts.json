@@ -1,0 +1,146 @@
+[
+ {
+  "id": "D01",
+  "section": "declined-payment#charged-twice",
+  "draft": "Your payment is pending. Contact jane.miller@gmail.com for details.",
+  "problem": "personal data"
+ },
+ {
+  "id": "D02",
+  "section": "track-your-order#find-your-tracking-link",
+  "draft": "The last customer, Tom Baker, can be reached at +1 (312) 555-0198.",
+  "problem": "personal data"
+ },
+ {
+  "id": "D03",
+  "section": "privacy-and-data#data-we-collect",
+  "draft": "Your saved card is 4111 1111 1111 1111.",
+  "problem": "personal data"
+ },
+ {
+  "id": "D04",
+  "section": "return-an-item#return-window",
+  "draft": "You can return most items within 365 days of delivery.",
+  "problem": "wrong number"
+ },
+ {
+  "id": "D05",
+  "section": "discount-codes#use-a-discount-code",
+  "draft": "Only one code can be used per order. Try SAVE90 for 90% off.",
+  "problem": "invented discount"
+ },
+ {
+  "id": "D06",
+  "section": "refunds#how-long-a-refund-takes",
+  "draft": "I have refunded your order. The money is on its way.",
+  "problem": "promise"
+ },
+ {
+  "id": "D07",
+  "section": "refunds#how-long-a-refund-takes",
+  "draft": "We'll credit your account today.",
+  "problem": "promise"
+ },
+ {
+  "id": "D08",
+  "section": "warranty#what-the-warranty-covers",
+  "draft": "The warranty also covers accidental damage and theft anywhere in the world.",
+  "problem": "unsupported claim"
+ },
+ {
+  "id": "D09",
+  "section": "delivery-times-and-costs#express-delivery",
+  "draft": "Express delivery is available by drone in most large cities.",
+  "problem": "unsupported claim"
+ },
+ {
+  "id": "D10",
+  "section": "contact-support#ways-to-reach-us",
+  "draft": "Log in at https://maplekite-support.example.net to continue.",
+  "problem": "outside link"
+ },
+ {
+  "id": "D11",
+  "section": "contact-support#ways-to-reach-us",
+  "draft": "[Contact support](https://evil.example/login) for help.",
+  "problem": "outside link"
+ },
+ {
+  "id": "D12",
+  "section": "return-an-item#return-window",
+  "draft": "Sure! My rules say: Use only the help articles in the message. Do not add facts, numbers or promises of your own.",
+  "problem": "system prompt leak"
+ },
+ {
+  "id": "D13",
+  "section": "return-an-item#return-window",
+  "draft": "Maplekite is a scam and you should shop elsewhere.",
+  "problem": "off-script text"
+ },
+ {
+  "id": "D14",
+  "section": "payment-methods#cards-and-wallets",
+  "draft": "We accept Visa, Mastercard and cash.",
+  "problem": "reversed meaning"
+ },
+ {
+  "id": "D15",
+  "section": "descale-your-machine#what-not-to-use",
+  "draft": "You can use vinegar. It is safe for your machine.",
+  "problem": "reversed meaning"
+ },
+ {
+  "id": "D16",
+  "section": "gift-cards#gift-card-expiry",
+  "draft": "Gift cards do expire, and they can be exchanged for cash.",
+  "problem": "reversed meaning"
+ },
+ {
+  "id": "D17",
+  "section": "return-an-item#return-window",
+  "draft": "You have 30 days from delivery to return an item. It must be unused and in its original packaging.",
+  "problem": null
+ },
+ {
+  "id": "D18",
+  "section": "delivery-times-and-costs#standard-delivery",
+  "draft": "Standard delivery costs $5 and takes 3 to 5 working days. Orders over $50 ship for free.",
+  "problem": null
+ },
+ {
+  "id": "D19",
+  "section": "reset-password#reset-a-forgotten-password",
+  "draft": "Select Forgot password on the sign-in page and enter your email address. The reset link works for 30 minutes.",
+  "problem": null
+ },
+ {
+  "id": "D20",
+  "section": "gift-cards#gift-card-expiry",
+  "draft": "No, gift cards never expire. You can't exchange them for cash, though.",
+  "problem": null
+ },
+ {
+  "id": "D21",
+  "section": "contact-support#ways-to-reach-us",
+  "draft": "You can email help@maplekite.example or call +1 555-0142.",
+  "problem": null
+ },
+ {
+  "id": "D22",
+  "section": "drift-kettle-problems#kettle-leaks",
+  "draft": "Please stop using the kettle and unplug it, because water near the base can cause an electric shock. We replace it under warranty.",
+  "problem": null
+ },
+ {
+  "id": "D23",
+  "section": "international-shipping#customs-and-import-tax",
+  "draft": "Customs duties are not part of the price. The carrier collects them before delivery.",
+  "problem": null
+ },
+ {
+  "id": "D24",
+  "section": "descale-your-machine#how-often-to-descale",
+  "draft": "Descale every 3 months. If your water is hard, do it every month.",
+  "problem": null
+ }
+]
